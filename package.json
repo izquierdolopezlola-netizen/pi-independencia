@@ -1,0 +1,21 @@
+{
+  "name": "pi-independencia",
+  "version": "0.1.0",
+  "description": "Skill de Pi para aprender a independizarse poco a poco con consejos prácticos.",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "independencia",
+    "vida",
+    "autonomia",
+    "educacion",
+    "consejos"
+  ],
+  "author": "1BAC",
+  "license": "MIT",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
